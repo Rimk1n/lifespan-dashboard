@@ -46,7 +46,9 @@ psql -U postgres -f server/database.sql
 
 ## Демо
 
-Откройте http://localhost:5173 в браузере.
+**Тестировать онлайн:** https://lifespan-dashboard.vercel.app/
+
+Локально: http://localhost:5173
 
 ## Лицензия
 
